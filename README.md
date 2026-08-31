@@ -24,7 +24,7 @@ Instead I wanted to learn how to:
 
 I think this project set up a good foundation on how C# connects with SQLite servers.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **C#**
 * **.NET**
@@ -36,7 +36,7 @@ I think this project set up a good foundation on how C# connects with SQLite ser
 
 `Microsoft.Data.Sqlite` is a lightweight ADO.NET provider for SQLite, allowing C# applications to work with SQLite through familiar ADO.NET concepts such as connections, commands, and data readers.
 
-## 📋 How It Works
+## How It Works
 
 When the application starts, it connects to a local SQLite database.
 
